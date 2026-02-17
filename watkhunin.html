@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>บ้านรักไทย | เที่ยวแม่ฮ่องสอน</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>เที่ยวแม่ฮ่องสอน</h1>
+    <p>เมืองสามหมอก ธรรมชาติบริสุทธิ์ และวัฒนธรรมชนเผ่า</p>
+</header>
+
+<section class="detail-page">
+
+    <!-- HERO -->
+    <div class="detail-box detail-hero">
+        <h1>บ้านรักไทย</h1>
+        <p>📍ตำบลหมอกจำแป่ อำเภอเมืองแม่ฮ่องสอน จังหวัดแม่ฮ่องสอน</p>
+    </div>
+
+    <!-- CONTENT -->
+    <div class="detail-box">
+        <div class="detail-section-title">วิดีโอแนะนำ</div>
+
+        <div class="detail-video">
+            <iframe
+                src="https://www.youtube.com/embed/6oSlbnrB8uE?si=FFpx-xVQU9L2BtVq"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+
+    <div class="detail-box">
+        <div class="detail-section-title">ข้อมูลที่น่าสนใจและจุดท่องเที่ยวน่าสนใจ</div>
+
+        <div class="detail-desc">
+            บ้านรักไทย เป็นหมู่บ้านชาวจีนยูนนานที่ตั้งอยู่ท่ามกลางหุบเขาใกล้ชายแดนไทย-เมียนมา โดดเด่นด้วยบรรยากาศเงียบสงบ บ้านดินแบบยูนนาน และไร่ชาที่เรียงรายตามไหล่เขา ไฮไลต์สำคัญคือทะเลสาบกลางหมู่บ้านที่มีสายหมอกลอยเหนือผิวน้ำในยามเช้า สร้างภาพวิวที่สวยงามและโรแมนติก นักท่องเที่ยวสามารถล่องเรือชมวิว ชิมชาอู่หลงรสเลิศ และลิ้มลองอาหารจีนยูนนานต้นตำรับ เช่น ขาหมูหมั่นโถว และบะหมี่ยูนนาน ช่วงฤดูหนาวอากาศจะเย็นสบาย เหมาะแก่การพักผ่อนสัมผัสธรรมชาติและวัฒนธรรมที่มีเอกลักษณ์เฉพาะตัว
+        </div>
+    </div>
+
+    <!-- GALLERY -->
+    <div class="detail-box">
+        <div class="detail-section-title">แกลเลอรีภาพ</div>
+
+        <div class="detail-gallery">
+            <img src="https://cms.dmpcdn.com/travel/2021/10/14/471b7640-2ca9-11ec-bfd9-97090d4e24ba_original.jpg" class="gallery-img active">
+            <img src="https://cms.dmpcdn.com/travel/2021/10/14/47290ad0-2ca9-11ec-bfd9-97090d4e24ba_original.jpg" class="gallery-img">
+            <img src="https://cms.dmpcdn.com/travel/2019/11/28/7d863a50-11ab-11ea-a6e1-5d3091fbffd6_original.JPG" class="gallery-img">
+            <img src="https://cms.dmpcdn.com/travel/2021/10/14/9075bb60-2caa-11ec-be9d-838428bcfc5b_original.jpg" class="gallery-img">
+
+            <div class="gallery-arrow arrow-left">◀</div>
+            <div class="gallery-arrow arrow-right">▶</div>
+        </div>
+    </div>
+
+    <!-- MAP -->
+    <div class="detail-box">
+        <div class="detail-section-title">แผนที่</div>
+
+        <div class="detail-map">
+            <iframe
+                src="https://www.google.com/maps?q=บ้านรักไทย+แม่ฮ่องสอน&output=embed">
+            </iframe>
+        </div>
+    </div>
+
+</section>
+
+<footer>
+    © 2026 เที่ยวแม่ฮ่องสอน
+</footer>
+
+<script>
+const images = document.querySelectorAll('.gallery-img');
+const left = document.querySelector('.arrow-left');
+const right = document.querySelector('.arrow-right');
+
+let current = 0;
+
+function showImage(index) {
+    images.forEach(img => img.classList.remove('active'));
+    images[index].classList.add('active');
+}
+
+left.addEventListener('click', () => {
+    current = (current - 1 + images.length) % images.length;
+    showImage(current);
+});
+
+right.addEventListener('click', () => {
+    current = (current + 1) % images.length;
+    showImage(current);
+});
+</script>
+
+</body>
+</html>

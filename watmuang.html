@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>วัดพระธาตุดอยกองมู | เที่ยวแม่ฮ่องสอน</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>เที่ยวแม่ฮ่องสอน</h1>
+    <p>เมืองสามหมอก ธรรมชาติบริสุทธิ์ และวัฒนธรรมชนเผ่า</p>
+</header>
+
+<section class="detail-page">
+
+    <!-- HERO -->
+    <div class="detail-box detail-hero">
+        <h1>วัดพระธาตุดอยกองมู</h1>
+        <p>📍อำเภอเมืองแม่ฮ่องสอน จังหวัดแม่ฮ่องสอน</p>
+    </div>
+
+    <!-- CONTENT -->
+    <div class="detail-box">
+        <div class="detail-section-title">วิดีโอแนะนำ</div>
+
+        <div class="detail-video">
+            <iframe
+                src="https://www.youtube.com/embed/d_3Sb2krTs8?si=KX6x58MNJkPBlZbm"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+
+    <div class="detail-box">
+        <div class="detail-section-title">ข้อมูลที่น่าสนใจและจุดท่องเที่ยวน่าสนใจ</div>
+
+        <div class="detail-desc">
+            วัดพระธาตุดอยกองมู เป็นวัดคู่บ้านคู่เมืองของจังหวัดแม่ฮ่องสอน ตั้งอยู่บนยอดดอยกองมู สามารถมองเห็นทัศนียภาพของตัวเมืองและทิวเขาสลับซับซ้อนได้แบบพาโนรามา องค์พระธาตุมีลักษณะศิลปะแบบมอญ ประกอบด้วยพระธาตุใหญ่และพระธาตุเล็ก สร้างขึ้นเพื่อประดิษฐานพระบรมสารีริกธาตุและพระเกศาธาตุ บริเวณโดยรอบเป็นจุดชมพระอาทิตย์ขึ้นและทะเลหมอกที่สวยงามมาก โดยเฉพาะในช่วงฤดูหนาว นักท่องเที่ยวสามารถเดินทางขึ้นไปสักการะเพื่อความเป็นสิริมงคล พร้อมทั้งถ่ายภาพวิวเมืองแม่ฮ่องสอนจากมุมสูงได้ตลอดทั้งปี บรรยากาศเงียบสงบ เหมาะแก่การพักผ่อนและทำบุญ
+        </div>
+    </div>
+
+    <!-- GALLERY -->
+    <div class="detail-box">
+        <div class="detail-section-title">แกลเลอรีภาพ</div>
+
+        <div class="detail-gallery">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/c/cc/%E0%B8%A2%E0%B8%B2%E0%B8%A1%E0%B9%82%E0%B8%9E%E0%B8%A5%E0%B9%89%E0%B9%80%E0%B8%9E%E0%B8%A5%E0%B9%89%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%95%E0%B8%B8%E0%B8%94%E0%B8%AD%E0%B8%A2%E0%B8%81%E0%B8%AD%E0%B8%87%E0%B8%A1%E0%B8%B9.jpg" class="gallery-img active">
+            <img src="https://cms.dmpcdn.com/travel/2020/10/07/5d247ec0-0854-11eb-8e63-57ba2e311afe_original.JPG" class="gallery-img">
+            <img src="https://cms.dmpcdn.com/travel/2020/10/07/6a209f50-0854-11eb-8e63-57ba2e311afe_original.JPG" class="gallery-img">
+            <img src="https://cms.dmpcdn.com/travel/2020/10/07/87bc9410-0854-11eb-8e63-57ba2e311afe_original.JPG" class="gallery-img">
+
+            <div class="gallery-arrow arrow-left">◀</div>
+            <div class="gallery-arrow arrow-right">▶</div>
+        </div>
+    </div>
+
+    <!-- MAP -->
+    <div class="detail-box">
+        <div class="detail-section-title">แผนที่</div>
+
+        <div class="detail-map">
+            <iframe
+                src="https://www.google.com/maps?q=วัดพระธาตุดอยกองมู+แม่ฮ่องสอน&output=embed">
+            </iframe>
+        </div>
+    </div>
+
+</section>
+
+<footer>
+    © 2026 เที่ยวแม่ฮ่องสอน
+</footer>
+
+<script>
+const images = document.querySelectorAll('.gallery-img');
+const left = document.querySelector('.arrow-left');
+const right = document.querySelector('.arrow-right');
+
+let current = 0;
+
+function showImage(index) {
+    images.forEach(img => img.classList.remove('active'));
+    images[index].classList.add('active');
+}
+
+left.addEventListener('click', () => {
+    current = (current - 1 + images.length) % images.length;
+    showImage(current);
+});
+
+right.addEventListener('click', () => {
+    current = (current + 1) % images.length;
+    showImage(current);
+});
+</script>
+
+</body>
+</html>

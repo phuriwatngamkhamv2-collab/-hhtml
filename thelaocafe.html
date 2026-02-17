@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>น้ำตกแม่สุรินทร์ | เที่ยวแม่ฮ่องสอน</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>เที่ยวแม่ฮ่องสอน</h1>
+    <p>เมืองสามหมอก ธรรมชาติสวยงาม และขุนเขาอันงดงาม</p>
+</header>
+
+<section class="detail-page">
+
+    <!-- HERO -->
+    <div class="detail-box detail-hero">
+        <h1>น้ำตกแม่สุรินทร์</h1>
+        <p>📍อุทยานแห่งชาติน้ำตกแม่สุรินทร์ จังหวัดแม่ฮ่องสอน</p>
+    </div>
+
+    <!-- CONTENT -->
+    <div class="detail-box">
+        <div class="detail-section-title">วิดีโอแนะนำ</div>
+
+        <div class="detail-video">
+            <iframe
+                src="https://www.youtube.com/embed/jXntxduskPs?si=mQEKbP6XoQJoCYh0"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+
+    <div class="detail-box">
+        <div class="detail-section-title">ข้อมูลที่น่าสนใจและจุดท่องเที่ยวน่าสนใจ</div>
+
+        <div class="detail-desc">
+            น้ำตกแม่สุรินทร์ เป็นหนึ่งในน้ำตกที่สูงและสวยงามที่สุดของจังหวัดแม่ฮ่องสอน ตั้งอยู่ภายในเขตอุทยานแห่งชาติน้ำตกแม่สุรินทร์ ลักษณะเด่นคือเป็นน้ำตกขนาดใหญ่ไหลตกจากหน้าผาสูงชันลงสู่แอ่งด้านล่างในระดับความสูงประมาณ 100 เมตร ท่ามกลางป่าเขาที่อุดมสมบูรณ์
+
+            ในช่วงฤดูฝน (ประมาณเดือนกรกฎาคม–ตุลาคม) จะเป็นช่วงที่น้ำตกมีความสวยงามและปริมาณน้ำมากที่สุด เสียงสายน้ำที่ไหลกระทบหน้าผาสร้างบรรยากาศที่สดชื่นและน่าประทับใจ เหมาะสำหรับการท่องเที่ยวเชิงธรรมชาติและการถ่ายภาพ
+
+            บริเวณโดยรอบมีจุดชมวิวที่สามารถมองเห็นทิวทัศน์ของน้ำตกและภูเขาได้อย่างชัดเจน นักท่องเที่ยวควรปฏิบัติตามคำแนะนำของเจ้าหน้าที่อุทยาน และใช้ความระมัดระวังเนื่องจากพื้นที่บางจุดมีความลาดชัน เปิดให้เข้าชมทุกวันตามเวลาทำการของอุทยานแห่งชาติ
+        </div>
+    </div>
+
+    <!-- GALLERY -->
+    <div class="detail-box">
+        <div class="detail-section-title">แกลเลอรีภาพ</div>
+
+        <div class="detail-gallery">
+            <img src="https://cms.dmpcdn.com/travel/2021/07/15/8644d590-e529-11eb-817b-17e2ded05283_webp_original.jpg" class="gallery-img active">
+            <img src="https://cms.dmpcdn.com/travel/2021/07/15/86423d80-e529-11eb-817b-17e2ded05283_webp_original.jpg" class="gallery-img">
+            <img src="https://cms.dmpcdn.com/travel/2021/07/15/872634e0-e529-11eb-b3f5-8140d94796e3_webp_original.jpg" class="gallery-img">
+            <div class="gallery-arrow arrow-left">◀</div>
+            <div class="gallery-arrow arrow-right">▶</div>
+        </div>
+    </div>
+
+    <!-- MAP -->
+    <div class="detail-box">
+        <div class="detail-section-title">แผนที่</div>
+
+        <div class="detail-map">
+            <iframe
+                src="https://www.google.com/maps?q=น้ำตกแม่สุรินทร์+แม่ฮ่องสอน&output=embed">
+            </iframe>
+        </div>
+    </div>
+
+</section>
+
+<footer>
+    © 2026 เที่ยวแม่ฮ่องสอน
+</footer>
+
+<script>
+const images = document.querySelectorAll('.gallery-img');
+const left = document.querySelector('.arrow-left');
+const right = document.querySelector('.arrow-right');
+
+let current = 0;
+
+function showImage(index) {
+    images.forEach(img => img.classList.remove('active'));
+    images[index].classList.add('active');
+}
+
+left.addEventListener('click', () => {
+    current = (current - 1 + images.length) % images.length;
+    showImage(current);
+});
+
+right.addEventListener('click', () => {
+    current = (current + 1) % images.length;
+    showImage(current);
+});
+</script>
+
+</body>
+</html>

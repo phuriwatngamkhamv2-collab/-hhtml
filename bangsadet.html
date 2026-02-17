@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>ถ้ำปลา | เที่ยวอ่างทอง</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>เที่ยวอ่างทอง</h1>
+    <p>เมืองพระใหญ่ ศิลปวัฒนธรรม และวิถีชีวิตเรียบง่าย</p>
+</header>
+
+<section class="detail-page">
+
+    <!-- HERO -->
+    <div class="detail-box detail-hero">
+        <h1>ถ้ำปลา</h1>
+        <p>📍วัดถ้ำปลา ตำบลจำปาหล่อ อำเภอเมือง จังหวัดอ่างทอง</p>
+    </div>
+
+    <!-- CONTENT -->
+    <div class="detail-box">
+        <div class="detail-section-title">วิดีโอแนะนำ</div>
+
+        <div class="detail-video">
+            <iframe
+                src="https://www.youtube.com/embed/23OZl5CaFAk?si=Z3hjVxAapjFU0aCo"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+
+    <div class="detail-box">
+        <div class="detail-section-title">ข้อมูลที่น่าสนใจและจุดท่องเที่ยวน่าสนใจ</div>
+
+        <div class="detail-desc">
+            ถ้ำปลา ตั้งอยู่ภายในวัดถ้ำปลา จังหวัดอ่างทอง เป็นแหล่งท่องเที่ยวทางธรรมชาติที่มีเอกลักษณ์โดดเด่น ภายในบริเวณวัดมีถ้ำหินปูนขนาดเล็กที่เป็นที่อยู่อาศัยของปลาน้ำจืดจำนวนมาก ชาวบ้านมีความเชื่อว่าปลาในถ้ำแห่งนี้เป็นปลาศักดิ์สิทธิ์ จึงไม่มีการจับหรือทำร้าย นักท่องเที่ยวสามารถให้อาหารปลาและชมบรรยากาศธรรมชาติที่ร่มรื่นได้อย่างใกล้ชิด
+
+            นอกจากนี้บริเวณวัดยังมีพระพุทธรูปประดิษฐานอยู่ภายในถ้ำ และจุดชมวิวที่สามารถมองเห็นทัศนียภาพโดยรอบได้อย่างสวยงาม บรรยากาศเงียบสงบ เหมาะแก่การทำบุญ ไหว้พระ และพักผ่อนหย่อนใจ เปิดให้เข้าชมทุกวัน ตั้งแต่เวลา 08.00–17.00 น. ถือเป็นอีกหนึ่งสถานที่ท่องเที่ยวที่ผสมผสานความงดงามทางธรรมชาติกับความศรัทธาทางพระพุทธศาสนาได้อย่างลงตัว
+        </div>
+    </div>
+
+    <!-- GALLERY -->
+    <div class="detail-box">
+        <div class="detail-section-title">แกลเลอรีภาพ</div>
+
+        <div class="detail-gallery">
+            <img src="https://cms.dmpcdn.com/travel/2021/01/12/5bd60ab0-5490-11eb-89e4-35f1a97d3869_original.jpg" class="gallery-img active">
+            <img src="https://cms.dmpcdn.com/travel/2021/01/12/727053c0-5490-11eb-8d28-4b8e3f30b51b_original.jpg" class="gallery-img">
+            <img src="https://cms.dmpcdn.com/travel/2021/01/12/83f8b330-5490-11eb-89e4-35f1a97d3869_original.jpg" class="gallery-img">
+            <div class="gallery-arrow arrow-left">◀</div>
+            <div class="gallery-arrow arrow-right">▶</div>
+        </div>
+    </div>
+
+    <!-- MAP -->
+    <div class="detail-box">
+        <div class="detail-section-title">แผนที่</div>
+
+        <div class="detail-map">
+            <iframe
+                src="https://www.google.com/maps?q=วัดถ้ำปลา อ่างทอง&output=embed">
+            </iframe>
+        </div>
+    </div>
+
+</section>
+
+<footer>
+    © 2026 เที่ยวอ่างทอง
+</footer>
+
+<script>
+const images = document.querySelectorAll('.gallery-img');
+const left = document.querySelector('.arrow-left');
+const right = document.querySelector('.arrow-right');
+
+let current = 0;
+
+function showImage(index) {
+    images.forEach(img => img.classList.remove('active'));
+    images[index].classList.add('active');
+}
+
+left.addEventListener('click', () => {
+    current = (current - 1 + images.length) % images.length;
+    showImage(current);
+});
+
+right.addEventListener('click', () => {
+    current = (current + 1) % images.length;
+    showImage(current);
+});
+</script>
+
+</body>
+</html>

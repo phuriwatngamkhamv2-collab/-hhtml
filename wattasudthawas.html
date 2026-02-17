@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>กองแลน (ปายแคนยอน) | เที่ยวแม่ฮ่องสอน</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>เที่ยวแม่ฮ่องสอน</h1>
+    <p>เมืองสามหมอก ธรรมชาติสวยงาม และวิถีชีวิตเรียบง่าย</p>
+</header>
+
+<section class="detail-page">
+
+    <!-- HERO -->
+    <div class="detail-box detail-hero">
+        <h1>กองแลน (ปายแคนยอน)</h1>
+        <p>📍ตำบลแม่ฮี้ อำเภอปาย จังหวัดแม่ฮ่องสอน</p>
+    </div>
+
+    <!-- CONTENT -->
+    <div class="detail-box">
+        <div class="detail-section-title">วิดีโอแนะนำ</div>
+
+        <div class="detail-video">
+            <iframe
+                src="https://www.youtube.com/embed/z-AWDkBoh4M?si=NDC1Mr2RVG45cZbB"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+
+    <div class="detail-box">
+        <div class="detail-section-title">ข้อมูลที่น่าสนใจและจุดท่องเที่ยวน่าสนใจ</div>
+
+        <div class="detail-desc">
+            กองแลน หรือที่รู้จักกันในชื่อ ปายแคนยอน เป็นสถานที่ท่องเที่ยวทางธรรมชาติที่มีชื่อเสียงของอำเภอปาย จังหวัดแม่ฮ่องสอน ลักษณะภูมิประเทศเกิดจากการกัดเซาะของลมและฝนเป็นเวลานาน ทำให้เกิดสันเขาดินแคบ ๆ และหน้าผาสูงชันคล้ายแกรนด์แคนยอนขนาดย่อม
+
+            จุดเด่นของกองแลนคือเส้นทางเดินบนสันเขาที่สามารถชมวิวภูเขาและป่าไม้ได้แบบ 360 องศา โดยเฉพาะช่วงพระอาทิตย์ตกที่ท้องฟ้าจะเปลี่ยนเป็นสีส้มทองสวยงามมาก เหมาะสำหรับการถ่ายภาพและชมธรรมชาติ อย่างไรก็ตาม เส้นทางบางช่วงค่อนข้างแคบและสูงชัน นักท่องเที่ยวควรใช้ความระมัดระวังในการเดินชมวิว
+
+            กองแลนเปิดให้เข้าชมทุกวัน ไม่มีค่าเข้าชม และเป็นหนึ่งในแลนด์มาร์กสำคัญที่ไม่ควรพลาดเมื่อมาเยือนอำเภอปาย
+        </div>
+    </div>
+
+    <!-- GALLERY -->
+    <div class="detail-box">
+        <div class="detail-section-title">แกลเลอรีภาพ</div>
+
+        <div class="detail-gallery">
+            <img src="https://cms.dmpcdn.com/travel/2020/07/29/4162cac0-d14a-11ea-8433-c5d4d14f3a3c_original.jpg" class="gallery-img active">
+            <img src="https://cms.dmpcdn.com/travel/2020/07/29/599dcb80-d14a-11ea-909c-4763ea019a1a_original.jpg" class="gallery-img">
+            <img src="https://cms.dmpcdn.com/travel/2020/07/29/69a3f7c0-d14a-11ea-bc70-952ca66cc368_original.jpg" class="gallery-img">
+            <div class="gallery-arrow arrow-left">◀</div>
+            <div class="gallery-arrow arrow-right">▶</div>
+        </div>
+    </div>
+
+    <!-- MAP -->
+    <div class="detail-box">
+        <div class="detail-section-title">แผนที่</div>
+
+        <div class="detail-map">
+            <iframe
+                src="https://www.google.com/maps?q=กองแลน+ปายแคนยอน&output=embed">
+            </iframe>
+        </div>
+    </div>
+
+</section>
+
+<footer>
+    © 2026 เที่ยวแม่ฮ่องสอน
+</footer>
+
+<script>
+const images = document.querySelectorAll('.gallery-img');
+const left = document.querySelector('.arrow-left');
+const right = document.querySelector('.arrow-right');
+
+let current = 0;
+
+function showImage(index) {
+    images.forEach(img => img.classList.remove('active'));
+    images[index].classList.add('active');
+}
+
+left.addEventListener('click', () => {
+    current = (current - 1 + images.length) % images.length;
+    showImage(current);
+});
+
+right.addEventListener('click', () => {
+    current = (current + 1) % images.length;
+    showImage(current);
+});
+</script>
+
+</body>
+</html>

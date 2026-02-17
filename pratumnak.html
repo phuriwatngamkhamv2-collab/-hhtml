@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>สะพานซูตองเป้ | เที่ยวแม่ฮ่องสอน</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>เที่ยวแม่ฮ่องสอน</h1>
+    <p>เมืองสามหมอก ธรรมชาติบริสุทธิ์ และวัฒนธรรมชนเผ่า</p>
+</header>
+
+<section class="detail-page">
+
+    <!-- HERO -->
+    <div class="detail-box detail-hero">
+        <h1>สะพานซูตองเป้</h1>
+        <p>📍ตำบลปางหมู อำเภอเมืองแม่ฮ่องสอน จังหวัดแม่ฮ่องสอน</p>
+    </div>
+
+    <!-- CONTENT -->
+    <div class="detail-box">
+        <div class="detail-section-title">วิดีโอแนะนำ</div>
+
+        <div class="detail-video">
+            <iframe
+                src="https://www.youtube.com/embed/UiDZ8GeE6xo?si=Z_QV5YoaRbfnyhJ3"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+
+    <div class="detail-box">
+        <div class="detail-section-title">ข้อมูลที่น่าสนใจและจุดท่องเที่ยวน่าสนใจ</div>
+
+        <div class="detail-desc">
+            สะพานซูตองเป้ เป็นสะพานไม้ไผ่ที่ยาวที่สุดแห่งหนึ่งในประเทศไทย สร้างขึ้นด้วยแรงศรัทธาของพระภิกษุและชาวบ้าน เพื่อใช้เป็นเส้นทางสัญจรระหว่างหมู่บ้านกับวัดภูสมะ สะพานทอดยาวผ่านทุ่งนาและลำธาร ท่ามกลางบรรยากาศธรรมชาติที่เงียบสงบ คำว่า “ซูตองเป้” เป็นภาษาไทใหญ่ แปลว่า “อธิษฐานสำเร็จ” ไฮไลต์สำคัญคือช่วงเช้าที่จะมีสายหมอกบางลอยเหนือทุ่งนา และภาพพระสงฆ์เดินบิณฑบาตบนสะพาน สร้างภาพที่งดงามและเป็นเอกลักษณ์ เหมาะสำหรับการถ่ายภาพ ชมพระอาทิตย์ขึ้น และสัมผัสวิถีชีวิตเรียบง่ายของชุมชนท้องถิ่น
+        </div>
+    </div>
+
+    <!-- GALLERY -->
+    <div class="detail-box">
+        <div class="detail-section-title">แกลเลอรีภาพ</div>
+
+        <div class="detail-gallery">
+            <img src="https://cms.dmpcdn.com/travel/2020/11/25/3c82d7a0-2f02-11eb-8c49-6ff1aae212a5_original.jpg" class="gallery-img active">
+            <img src="https://cms.dmpcdn.com/travel/2020/11/25/3cd675e0-2f02-11eb-bed4-0972e345f90c_original.jpg" class="gallery-img">
+            <img src="https://cms.dmpcdn.com/travel/2020/11/25/3ca309d0-2f02-11eb-bed4-0972e345f90c_original.jpg" class="gallery-img">
+
+            <div class="gallery-arrow arrow-left">◀</div>
+            <div class="gallery-arrow arrow-right">▶</div>
+        </div>
+    </div>
+
+    <!-- MAP -->
+    <div class="detail-box">
+        <div class="detail-section-title">แผนที่</div>
+
+        <div class="detail-map">
+            <iframe
+                src="https://www.google.com/maps?q=สะพานซูตองเป้+แม่ฮ่องสอน&output=embed">
+            </iframe>
+        </div>
+    </div>
+
+</section>
+
+<footer>
+    © 2026 เที่ยวแม่ฮ่องสอน
+</footer>
+
+<script>
+const images = document.querySelectorAll('.gallery-img');
+const left = document.querySelector('.arrow-left');
+const right = document.querySelector('.arrow-right');
+
+let current = 0;
+
+function showImage(index) {
+    images.forEach(img => img.classList.remove('active'));
+    images[index].classList.add('active');
+}
+
+left.addEventListener('click', () => {
+    current = (current - 1 + images.length) % images.length;
+    showImage(current);
+});
+
+right.addEventListener('click', () => {
+    current = (current + 1) % images.length;
+    showImage(current);
+});
+</script>
+
+</body>
+</html>

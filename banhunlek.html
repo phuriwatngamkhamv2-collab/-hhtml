@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>อำเภอปาย | เที่ยวแม่ฮ่องสอน</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>เที่ยวแม่ฮ่องสอน</h1>
+    <p>เมืองสามหมอก ธรรมชาติสวยงาม และวิถีชีวิตเรียบง่าย</p>
+</header>
+
+<section class="detail-page">
+
+    <!-- HERO -->
+    <div class="detail-box detail-hero">
+        <h1>อำเภอปาย</h1>
+        <p>📍อำเภอปาย จังหวัดแม่ฮ่องสอน</p>
+    </div>
+
+    <!-- CONTENT -->
+    <div class="detail-box">
+        <div class="detail-section-title">วิดีโอแนะนำ</div>
+
+        <div class="detail-video">
+            <iframe
+                src="https://www.youtube.com/embed/rYa-8WrgZkM?si=FSs0ud07ZXe66G1J"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+
+    <div class="detail-box">
+        <div class="detail-section-title">ข้อมูลที่น่าสนใจและจุดท่องเที่ยวน่าสนใจ</div>
+
+        <div class="detail-desc">
+            อำเภอปาย เป็นแหล่งท่องเที่ยวยอดนิยมของจังหวัดแม่ฮ่องสอน มีชื่อเสียงด้านธรรมชาติที่สวยงาม อากาศเย็นสบายตลอดทั้งปี และบรรยากาศเมืองเล็กที่เงียบสงบ โอบล้อมด้วยภูเขาและสายหมอกในยามเช้า เหมาะสำหรับผู้ที่ต้องการพักผ่อนท่ามกลางธรรมชาติ
+
+            สถานที่ท่องเที่ยวสำคัญในอำเภอปาย ได้แก่ น้ำพุร้อนท่าปาย ที่สามารถแช่น้ำแร่ท่ามกลางธรรมชาติได้อย่างผ่อนคลาย, กองแลนหรือปายแคนยอน จุดชมวิวพระอาทิตย์ตกที่มีภูมิประเทศแปลกตา, สะพานประวัติศาสตร์ปาย ที่เป็นแลนด์มาร์กสำคัญ และถนนคนเดินปายที่เต็มไปด้วยร้านอาหาร ของที่ระลึก และบรรยากาศสุดชิลในยามค่ำคืน
+
+            อำเภอปายเปิดต้อนรับนักท่องเที่ยวตลอดทั้งปี โดยช่วงฤดูหนาว (พฤศจิกายน–กุมภาพันธ์) จะได้รับความนิยมมากที่สุด เนื่องจากมีทะเลหมอกและอากาศหนาวเย็น เหมาะแก่การท่องเที่ยวเชิงธรรมชาติและถ่ายภาพ
+        </div>
+    </div>
+
+    <!-- GALLERY -->
+    <div class="detail-box">
+        <div class="detail-section-title">แกลเลอรีภาพ</div>
+
+        <div class="detail-gallery">
+            <img src="https://cms.dmpcdn.com/travel/2020/01/15/f08a9420-3770-11ea-96b9-fb57831f8879_original.JPG" class="gallery-img active">
+            <img src="https://cms.dmpcdn.com/travel/2020/07/29/4162cac0-d14a-11ea-8433-c5d4d14f3a3c_original.jpg" class="gallery-img">
+            <img src="https://cms.dmpcdn.com/travel/2020/01/15/41b00af0-377c-11ea-96b9-fb57831f8879_original.JPG" class="gallery-img">
+            <img src="https://cms.dmpcdn.com/travel/2021/01/27/69e6cc30-609c-11eb-803e-b53f0424d477_original.jpg" class="gallery-img">
+            <div class="gallery-arrow arrow-left">◀</div>
+            <div class="gallery-arrow arrow-right">▶</div>
+        </div>
+    </div>
+
+    <!-- MAP -->
+    <div class="detail-box">
+        <div class="detail-section-title">แผนที่</div>
+
+        <div class="detail-map">
+            <iframe
+                src="https://www.google.com/maps?q=อำเภอปาย+แม่ฮ่องสอน&output=embed">
+            </iframe>
+        </div>
+    </div>
+
+</section>
+
+<footer>
+    © 2026 เที่ยวแม่ฮ่องสอน
+</footer>
+
+<script>
+const images = document.querySelectorAll('.gallery-img');
+const left = document.querySelector('.arrow-left');
+const right = document.querySelector('.arrow-right');
+
+let current = 0;
+
+function showImage(index) {
+    images.forEach(img => img.classList.remove('active'));
+    images[index].classList.add('active');
+}
+
+left.addEventListener('click', () => {
+    current = (current - 1 + images.length) % images.length;
+    showImage(current);
+});
+
+right.addEventListener('click', () => {
+    current = (current + 1) % images.length;
+    showImage(current);
+});
+</script>
+
+</body>
+</html>
